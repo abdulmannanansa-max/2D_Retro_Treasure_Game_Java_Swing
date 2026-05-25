@@ -66,10 +66,10 @@ My2DGame/
 
 | Key | Action |
 |-----|--------|
-| ↑ Arrow Up | Move up |
-| ↓ Arrow Down | Move down |
-| ← Arrow Left | Move left |
-| → Arrow Right | Move right |
+| W | Move up |
+| S | Move down |
+| A | Move left |
+| D | Move right |
 
 ## How to Play
 
