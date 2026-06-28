@@ -11,7 +11,7 @@ public class Boots extends SuperObject{
 
         name = "Boots";
         try{
-            image = ImageIO.read(getClass().getResourceAsStream("/Objects/boots.png"));
+            image = ImageIO.read(getClass().getResourceAsStream("/Resource/Objects/boots.png"));
             utilityTools.scaleImage(image,gamePanel.tileSize,gamePanel.tileSize);
 
         } catch (IOException e) {

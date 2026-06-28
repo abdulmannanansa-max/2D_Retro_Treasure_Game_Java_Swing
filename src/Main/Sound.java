@@ -11,11 +11,11 @@ public class Sound {
     URL soundURL[] = new URL[30];
 
     public Sound() {
-       soundURL[0] = getClass().getResource("/Sound/BlueBoyAdventure.wav");
-       soundURL[1] = getClass().getResource("/Sound/coin.wav");
-       soundURL[2] = getClass().getResource("/Sound/unlock.wav");
-       soundURL[3] = getClass().getResource("/Sound/fanfare.wav");
-       soundURL[4] = getClass().getResource("/Sound/blocked.wav");
+       soundURL[0] = getClass().getResource("/Resource/Sound/BlueBoyAdventure.wav");
+       soundURL[1] = getClass().getResource("/Resource/Sound/coin.wav");
+       soundURL[2] = getClass().getResource("/Resource/Sound/unlock.wav");
+       soundURL[3] = getClass().getResource("/Resource/Sound/fanfare.wav");
+       soundURL[4] = getClass().getResource("/Resource/Sound/blocked.wav");
 
     }
 

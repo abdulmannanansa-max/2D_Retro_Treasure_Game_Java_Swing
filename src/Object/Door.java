@@ -13,7 +13,7 @@ public class Door extends SuperObject{
 
         name = "Door";
         try{
-            image = ImageIO.read(getClass().getResourceAsStream("/Objects/door.png"));
+            image = ImageIO.read(getClass().getResourceAsStream("/Resource/Objects/door.png"));
             utilityTools.scaleImage(image, gamePanel.tileSize, gamePanel.tileSize);
 
         } catch (IOException e) {

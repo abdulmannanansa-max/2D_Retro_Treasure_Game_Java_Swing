@@ -13,7 +13,7 @@ public class Key extends SuperObject{
 
         name = "Key";
         try{
-            image = ImageIO.read(getClass().getResourceAsStream("/Objects/key.png"));
+            image = ImageIO.read(getClass().getResourceAsStream("/Resource/Objects/key.png"));
             utilityTools.scaleImage(image,gamePanel.tileSize,gamePanel.tileSize);
         } catch (IOException e) {
             e.printStackTrace();
